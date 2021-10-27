@@ -1,3 +1,3 @@
 Conference papers
-* Gaurav Verma, Murali Emani, Chunhua Liao, Pei-Hung Lin, Tristan Vanderbruggen, Xipeng Shen, Barbara Chapman, HPCFAIR: Enabling FAIR AI for HPC Applications, 2021 IEEE/ACM Workshop on Machine Learning in High Performance Computing Environments (MLHPC)
+* Gaurav Verma, Murali Emani, Chunhua Liao, Pei-Hung Lin, Tristan Vanderbruggen, Xipeng Shen, Barbara Chapman, HPCFAIR: Enabling FAIR AI for HPC Applications, 2021 IEEE/ACM Workshop on Machine Learning in High Performance Computing Environments (MLHPC)  (LLNL-CONF-826435)
 * Chunhua Liao, Pei-Hung Lin, Gaurav Verma, Tristan Vanderbruggen, Murali Emani, Zifan Nan, Xipeng Shen, HPC Ontology: Towards a Unified Ontology for Managing Training Datasets and AI Models for High-Performance Computing, 2021 IEEE/ACM Workshop on Machine Learning in High Performance Computing Environments (MLHPC) (LLNL-CONF-826494)
